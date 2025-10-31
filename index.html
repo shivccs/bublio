@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bublio — Play to Earn on Any Device</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header container">
+    <div class="brand">
+      <div class="logo-bubble">🫧</div>
+      <span class="brand-name">Bublio</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <h1>Play-to-Earn that <span class="accent">doesn’t touch</span> your wallet</h1>
+        <p class="lead">Earn <strong>$SOL</strong> rewards by playing the game on any device — without connecting your wallet or giving permissions. Simply enjoy and earn.</p>
+        <p class="subtle">Security first: we never request private keys, seed phrases, or wallet connections. Just play, level up, and earn.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="bubbles">
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+            <span class="bubble"></span>
+        </div>
+        </div>
+    </section>
+
+    <section id="how" class="how container">
+      <h2>3 easy steps</h2>
+      <div class="steps">
+        <article class="step-card"><div class="step-badge">1</div><h3>Paste Wallet</h3><p>Simply input your SOL address — used only for sending your earned rewards.</p></article>
+        <div class="arrow">➜</div>
+        <article class="step-card"><div class="step-badge">2</div><h3>Play Levels</h3><p>Advance through fun, vibrant levels and collect points as you go.</p></article>
+        <div class="arrow">➜</div>
+        <article class="step-card"><div class="step-badge">3</div><h3>Earn $SOL</h3><p>Rewards would be distributed on a scheduled basis</p></article>
+      </div>
+    </section>
+
+    <section id="tokenomics" class="tokenomics container">
+      <div class="tok-left">
+        <h2>Tokenomics</h2>
+        <p class="sub"></p>
+        <ul class="legend" id="legend">
+          <li data-key="presale"><span class="swatch" style="background:var(--pink)"></span><span class="name">50% Presale</span><span class="desc">Bootstraps community ownership via initial distribution.</span></li>
+          <li data-key="supply"><span class="swatch" style="background:var(--accent)"></span><span class="name">20% Supply</span><span class="desc">Provides liquidity and keeps the ecosystem stable.</span></li>
+          <li data-key="kols"><span class="swatch" style="background:var(--yellow)"></span><span class="name">10% KOLs</span><span class="desc">Rewards strategic partners who drive awareness.</span></li>
+          <li data-key="rewards"><span class="swatch" style="background:var(--sky)"></span><span class="name">10% Rewards & Marketing</span><span class="desc">Funds in-game rewards and growth campaigns.</span></li>
+          <li data-key="team"><span class="swatch" style="background:#9aa1ff"></span><span class="name">10% Team</span><span class="desc">Vested for long-term alignment of core contributors.</span></li>
+        </ul>
+      </div>
+
+      <div class="tok-right">
+        <svg id="pie" class="pie-svg" viewBox="0 0 200 200"
+             role="img"
+             aria-label="Presale 50%, Supply 20%, KOLs 10%, Rewards & Marketing 10%, Team 10%">
+        </svg>
+        <div id="tooltip" class="tooltip" hidden></div>
+      </div>
+    </section>
+
+    <section id="socials" class="socials container">
+  <h2>Join the community</h2>
+  <div class="icons">
+    <a class="icon" href="https://t.me/bublioportal" target="_blank">
+      <svg viewBox="0 0 24 24" width="28" height="28">
+        <path d="M9.036 15.803l-.376 5.301c.537 0 .768-.231 1.045-.508l2.507-2.41 5.195 3.804c.952.527 1.613.252 1.873-.882l3.392-15.89c.302-1.406-.507-1.956-1.432-1.613L1.38 9.559c-1.352.526-1.331 1.284-.229 1.627l5.428 1.694 12.61-7.96c.593-.36 1.133-.161.689.199z"/>
+      </svg>
+      <span>Telegram</span>
+    </a>
+
+    <a class="icon" href="https://x.com/Bublio_xyz" target="_blank">
+      <svg viewBox="0 0 24 24" width="28" height="28">
+        <path d="M18.244 2H21l-6.51 7.44L22 22h-6.78l-4.9-6.41L4.6 22H2l6.97-7.96L2.4 2h6.83l4.43 5.83L18.24 2z"/>
+      </svg>
+      <span>X (Twitter)</span>
+    </a>
+  </div>
+
+  <p class="foot">© <span id="year"></span> Bublio. Play anywhere. Keep your keys safe.</p>
+
+  <!-- Verified Badge -->
+  <div class="verified-badge">
+    <img src="images/verified-assure-defi.png" alt="Verified by Assure DeFi" />
+  </div>
+</section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
