@@ -4,17 +4,43 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Bublio — Play to Earn on Any Device</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/bubliologo.jpg">
+
+  <!-- Meta OG (for social previews) -->
+  <meta property="og:title" content="Bublio — Play to Earn on Any Device">
+  <meta property="og:description" content="Earn $SOL rewards by playing Bublio — the Web3 game that doesn’t require wallet connection.">
+  <meta property="og:image" content="assets/bubliobanner.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts and Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path d="M12 5l7 7-1.41 1.41L13 9.83V20h-2V9.83L6.41 13.41 5 12z"/>
+    </svg>
+  </button>
+
   <header class="site-header container">
     <div class="brand">
-      <div class="logo-bubble">🫧</div>
+      <img src="assets/bubliologo.jpg" alt="Bublio Logo" class="brand-logo">
       <span class="brand-name">Bublio</span>
     </div>
+
+    <nav class="nav-links">
+      <a href="#how">How To Play</a>
+      <a href="#tokenomics">Tokenomics</a>
+      <a href="#audit">KYC</a>
+      <a href="#socials">Join Us</a>
+    </nav>
   </header>
 
   <main>
@@ -25,28 +51,16 @@
         <p class="subtle">Security first: we never request private keys, seed phrases, or wallet connections. Just play, level up, and earn.</p>
       </div>
 
+      <!-- Hero Banner Visual -->
       <div class="hero-visual" aria-hidden="true">
         <div class="bubbles">
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
+          <span class="bubble"></span><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span>
+          <span class="bubble"></span><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span>
+          <span class="bubble"></span><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span>
+          <span class="bubble"></span><span class="bubble"></span><span class="bubble"></span><span class="bubble"></span>
+          <span class="bubble"></span><span class="bubble"></span>
         </div>
-        </div>
+      </div>
     </section>
 
     <section id="how" class="how container">
@@ -56,14 +70,13 @@
         <div class="arrow">➜</div>
         <article class="step-card"><div class="step-badge">2</div><h3>Play Levels</h3><p>Advance through fun, vibrant levels and collect points as you go.</p></article>
         <div class="arrow">➜</div>
-        <article class="step-card"><div class="step-badge">3</div><h3>Earn $SOL</h3><p>Rewards would be distributed on a scheduled basis</p></article>
+        <article class="step-card"><div class="step-badge">3</div><h3>Earn $SOL</h3><p>Rewards would be distributed on a scheduled basis.</p></article>
       </div>
     </section>
 
     <section id="tokenomics" class="tokenomics container">
       <div class="tok-left">
         <h2>Tokenomics</h2>
-        <p class="sub"></p>
         <ul class="legend" id="legend">
           <li data-key="presale"><span class="swatch" style="background:var(--pink)"></span><span class="name">50% Presale</span><span class="desc">Bootstraps community ownership via initial distribution.</span></li>
           <li data-key="supply"><span class="swatch" style="background:var(--accent)"></span><span class="name">20% Supply</span><span class="desc">Provides liquidity and keeps the ecosystem stable.</span></li>
@@ -82,32 +95,34 @@
       </div>
     </section>
 
+    <section id="audit" class="audit container">
+      <div class="audit-left">
+        <h2>KYC & Verification</h2>
+        <p>We have been <strong>KYC’ed and verified</strong> by 
+          <a href="https://x.com/AssureDefi" target="_blank">Assure DeFi</a>, a trusted verification firm ensuring transparency and credibility for blockchain projects.</p>
+        <p>Assure DeFi’s certification confirms that our team has undergone identity verification, and that the team is willing to prioritize credibility and trust.</p>
+
+      </div>
+
+      <div class="audit-right">
+        <img src="assets/assuredefilogo.png" alt="Assure DeFi Logo" class="assure-logo" />
+      </div>
+    </section>
+
     <section id="socials" class="socials container">
-  <h2>Join the community</h2>
-  <div class="icons">
-    <a class="icon" href="https://t.me/bublioportal" target="_blank">
-      <svg viewBox="0 0 24 24" width="28" height="28">
-        <path d="M9.036 15.803l-.376 5.301c.537 0 .768-.231 1.045-.508l2.507-2.41 5.195 3.804c.952.527 1.613.252 1.873-.882l3.392-15.89c.302-1.406-.507-1.956-1.432-1.613L1.38 9.559c-1.352.526-1.331 1.284-.229 1.627l5.428 1.694 12.61-7.96c.593-.36 1.133-.161.689.199z"/>
-      </svg>
-      <span>Telegram</span>
-    </a>
-
-    <a class="icon" href="https://x.com/Bublio_xyz" target="_blank">
-      <svg viewBox="0 0 24 24" width="28" height="28">
-        <path d="M18.244 2H21l-6.51 7.44L22 22h-6.78l-4.9-6.41L4.6 22H2l6.97-7.96L2.4 2h6.83l4.43 5.83L18.24 2z"/>
-      </svg>
-      <span>X (Twitter)</span>
-    </a>
-  </div>
-
-  <p class="foot">© <span id="year"></span> Bublio. Play anywhere. Keep your keys safe.</p>
-
-  <!-- Verified Badge -->
-  <div class="verified-badge">
-    <img src="images/verified-assure-defi.png" alt="Verified by Assure DeFi" />
-  </div>
-</section>
-
+      <h2>Join the community</h2>
+      <div class="icons">
+        <a class="icon" href="https://t.me/bublioportal" target="_blank">
+          <svg viewBox="0 0 24 24" width="28" height="28"><path d="M9.036 15.803l-.376 5.301c.537 0 .768-.231 1.045-.508l2.507-2.41 5.195 3.804c.952.527 1.613.252 1.873-.882l3.392-15.89c.302-1.406-.507-1.956-1.432-1.613L1.38 9.559c-1.352.526-1.331 1.284-.229 1.627l5.428 1.694 12.61-7.96c.593-.36 1.133-.161.689.199z"/></svg><span>Telegram</span></a>
+        <a class="icon" href="https://x.com/Bublio_xyz" target="_blank">
+          <svg viewBox="0 0 24 24" width="28" height="28">
+            <path d="M18.244 2H21l-6.51 7.44L22 22h-6.78l-4.9-6.41L4.6 22H2l6.97-7.96L2.4 2h6.83l4.43 5.83L18.24 2z"/>
+          </svg>
+          <span>X (Twitter)</span>
+        </a>
+      </div>
+      <p class="foot">© <span id="year"></span> Bublio. Play anywhere. Keep your keys safe.</p>
+    </section>
   </main>
 
   <script src="script.js"></script>

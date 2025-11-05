@@ -95,3 +95,44 @@ function polar(cx, cy, r, deg) {
 function getCSS(v) {
   return getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 }
+
+
+(function(){
+  const box = document.querySelector('.hero-visual');
+  if(!box) return;
+  const setH = () => box.style.setProperty('--h', box.offsetHeight + 'px');
+  window.addEventListener('load', setH);
+  window.addEventListener('resize', setH);
+  setH();
+})();
+
+
+// Back to Top logic
+(function(){
+  const btn = document.getElementById('backToTop');
+  if(!btn) return;
+
+  const SHOW_AT = 400; // px scrolled before showing
+  const onScroll = () => {
+    if (window.scrollY > SHOW_AT) {
+      btn.classList.add('show');
+    } else {
+      btn.classList.remove('show');
+    }
+  };
+
+  // Smooth scroll to top; respects prefers-reduced-motion via CSS
+  const toTop = (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', toTop);
+  btn.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') { toTop(e); }
+  });
+
+  // Initial state
+  onScroll();
+})();
